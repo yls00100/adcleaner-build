@@ -51,4 +51,4 @@ jobs:
         with:
           files: out/*.apk
           generate_release_notes: true
-          prerelease: false
+          prerelease: false 
